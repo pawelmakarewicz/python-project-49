@@ -10,4 +10,4 @@ select = ["E", "F", "I", "C90", "UP", "B", "S", "FURB", "RUF"]
 # assert в тестах это норма pytest
 "tests/**" = ["assert"]
 # В играх random нужен для заданий, а не для криптографии
-"src/brain_games/scripts/*.py" = ["suspicious-non-cryptographic-random-usage"]
+"src/brain_games/games/*.py" = ["suspicious-non-cryptographic-random-usage"]
