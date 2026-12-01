@@ -9,3 +9,5 @@ select = ["E", "F", "I", "C90", "UP", "B", "S", "FURB", "RUF"]
 "__init__.py" = ["unused-import"]
 # assert в тестах это норма pytest
 "tests/**" = ["assert"]
+# В играх random нужен для заданий, а не для криптографии
+"src/brain_games/scripts/*.py" = ["suspicious-non-cryptographic-random-usage"]
